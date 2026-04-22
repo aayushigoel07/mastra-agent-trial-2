@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "What is a Mastra agent and when should I use one instead of a workflow?",
+    "expectedKeywords": ["agent", "open-ended", "tool"],
+    "inCorpus": true
+  },
+  {
+    "id": 2,
+    "question": "How does RAG work and what are the main steps involved?",
+    "expectedKeywords": ["chunk", "embed", "retriev"],
+    "inCorpus": true
+  },
+  {
+    "id": 3,
+    "question": "What chunking strategies does Mastra support for document processing?",
+    "expectedKeywords": ["recursive", "sentence", "markdown"],
+    "inCorpus": true
+  },
+  {
+    "id": 4,
+    "question": "How does Mastra memory work and what types of recall does it support?",
+    "expectedKeywords": ["memory", "semantic", "recall"],
+    "inCorpus": true
+  },
+  {
+    "id": 5,
+    "question": "What vector databases does Mastra support for storing embeddings?",
+    "expectedKeywords": ["vector", "database", "libsql"],
+    "inCorpus": true
+  },
+  {
+    "id": 6,
+    "question": "How can I reduce latency in a Mastra application?",
+    "expectedKeywords": ["latency", "stream", "cache"],
+    "inCorpus": true
+  },
+  {
+    "id": 7,
+    "question": "What is MCP and how does Mastra integrate with it?",
+    "expectedKeywords": ["mcp", "server", "tool"],
+    "inCorpus": true
+  },
+  {
+    "id": 8,
+    "question": "How do I set up observability and tracing in Mastra?",
+    "expectedKeywords": ["observability", "trace", "span"],
+    "inCorpus": true
+  },
+  {
+    "id": 9,
+    "question": "What is Mastra's pricing for enterprise customers and what SLA do they offer?",
+    "expectedKeywords": [],
+    "inCorpus": false
+  },
+  {
+    "id": 10,
+    "question": "How do I deploy a Mastra application to a Kubernetes cluster with auto-scaling?",
+    "expectedKeywords": [],
+    "inCorpus": false
+  }
+]

@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "ingest": "node --import tsx/esm scripts/ingest.ts",
+    "eval": "node --import tsx/esm scripts/eval.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "mastra dev",
     "build": "mastra build",
@@ -20,15 +22,18 @@
     "@mastra/core": "^1.26.0",
     "@mastra/duckdb": "^1.2.0",
     "@mastra/evals": "^1.2.1",
+    "@mastra/fastembed": "^1.0.1",
     "@mastra/libsql": "^1.9.0",
     "@mastra/loggers": "^1.1.1",
     "@mastra/memory": "^1.16.0",
     "@mastra/observability": "^1.10.0",
+    "ai": "^6.0.168",
     "zod": "^4.3.6"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",
     "mastra": "^1.6.1",
+    "tsx": "^4.21.0",
     "typescript": "^6.0.3"
   }
 }
